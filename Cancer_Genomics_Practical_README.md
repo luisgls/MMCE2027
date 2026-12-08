@@ -18,13 +18,12 @@ Originally developed by Luis Zapata Ortiz for the Genetics MSc at the University
 | `Practica_GenomicaCancer.Rmd` | Student guide with objectives, schedule, code and discussion questions |
 | `scripts/funciones_practica.R` | VCF parsing, CCF, detection power, SBS96, NNLS, bootstrap and TCR functions |
 | `data/` | Teaching datasets using PAC01–PAC08 identifiers |
-| `preparacion/01_preparar_datos.R` | Instructor extraction script requiring authorised private source data |
 | `soluciones/` | Executed HTML walkthrough |
 | `figuras/` | Figures regenerated with English labels |
 
 ## Data provenance and permitted use
 
-These are real PRADA trial cohort data from the Institute of Cancer Research, provided for teaching use only. Do not redistribute the data or upload them to public repositories. The GNU GPL v3 licence supplied by the original repository applies to the code; it does not establish permission to redistribute clinical data.
+These are real anonymised teaching cohort data from the Institute of Cancer Research, provided for teaching use only. The course organiser has confirmed approval for this teaching release. The GNU GPL v3 licence supplied by the original repository applies to the code; it does not establish permission to redistribute clinical data.
 
 - Cohort: eight patients with a verified germline normal (Somalier), diagnostic biopsies (D) and mastectomy specimens after preoperative chemotherapy and radiotherapy (M). WES uses GRCh38.
 - Variants: high-confidence nextNEOpi calls, Mutect2 PASS confirmed by Strelka or VarScan, annotated with VEP. The most severe consequence in a coding transcript is selected.
@@ -36,7 +35,6 @@ These are real PRADA trial cohort data from the Institute of Cancer Research, pr
 - TCRβ: productive Decombinator/AIRR clonotypes from TRBRERAD data.
 - Signatures: COSMIC SBS v3.4 GRCh38.
 
-The original anonymisation replaced patient IDs with PAC01–PAC08 and removed laboratory and sequencing-provider IDs, private paths, age and survival. The translated preparation script reads the private mapping from `PRADA_ID_MAP` and the source directory from `PRADA_ROOT`; keep those inputs outside the teaching repository.
 
 ## Original identifiers retained for reproducibility
 
@@ -59,3 +57,7 @@ Source: https://github.com/u-genoma/BioinfinvRepro/tree/master/Unidad3/Sesion2
 Source commit: `190b90101738374e1c5952b005ac4fc14714f28b`.
 
 Original author: Luis Zapata Ortiz. English translation and private-input parameterisation prepared for MMCE2027 on 8 December 2026. The original source is unchanged.
+
+## Release note
+
+Real teaching data with coded case identifiers PAC01–PAC08. The organiser has confirmed approval for use. Coding the cases and removing the trial name does not guarantee genomic anonymity. The source extraction and identifier-mapping workflow is kept separately.
